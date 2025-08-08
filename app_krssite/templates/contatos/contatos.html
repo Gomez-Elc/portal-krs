@@ -1,0 +1,63 @@
+{% extends 'base.html' %} {% load static %} {% block conteudo %}
+
+<!-- container contatos/mapa -->
+<div>
+  <div class="container-fluid" style="color: #2b52a0">
+    <div class="d-grid gap-3">
+      <div class="p-4">
+        <div class="row">
+          <!-- contatos -->
+          <div class="col">
+            <div>
+              <h3><strong>Nossos Contatos</strong></h3>
+            </div>
+            <div style="margin-top: 20px">
+              <h5>Localização</h5>
+              <p>
+                Nosso escritório fica localizado na rua Abid Auada, 386, sala
+                19, Jardim Lambreta, Cotia - SP<br />
+                Temos parceria com co-working na cidade de São Paulo, proximo a
+                avenida Paulista.<br />
+                (Devido a equipe estar em regime hibrido, pedimos que agende um
+                horário antes de fazer uma visita)
+              </p>
+              <h5>Telefone</h5>
+              <p>11 93074-3037</p>
+            </div>
+            <!-- botões -->
+            <div>
+              <a
+                href="https://www.linkedin.com/in/krs-%C3%A1pice-43abb3366/"
+                target="_blank"
+                ><img src="{% static 'site/icones/icons8-linkedin-48.png' %}"
+              /></a>
+              <a href="https://www.youtube.com/@krsapice" target="_blank"
+                ><img src="{% static 'site/icones/icons8-youtube-48.png' %}"
+              /></a>
+              <a href="https://www.instagram.com/krsapice/" target="_blank"
+                ><img src="{% static 'site/icones/icons8-instagram-48.png' %}"
+              /></a>
+              <a href="https://wa.me/5511930743037" target="_blank"
+                ><img src="{% static 'site/icones/icons8-whatsapp-48.png' %}"
+              /></a>
+            </div>
+          </div>
+
+          <!-- google maps -->
+          <div class="col">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.327289682621!2d-46.83378612457797!3d-23.592592362740533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cfaab6b65c40fd%3A0x22e328dbf7d0f0f4!2sR.%20Adib%20Auada%2C%20n%C2%B0386%20-%2019%20-%20Jardim%20Lambreta%2C%20Cotia%20-%20SP%2C%2006710-700!5e0!3m2!1spt-BR!2sbr!4v1753791586385!5m2!1spt-BR!2sbr"
+              width="450"
+              height="350"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

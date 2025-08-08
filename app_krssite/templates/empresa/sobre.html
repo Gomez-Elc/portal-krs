@@ -1,0 +1,70 @@
+{% extends 'base.html' %} {% block conteudo %}
+
+<!-- container historia -->
+<div class="container-fluid" style="color: #2b52a0; background-color: #bfd2ee">
+  <div class="d-grid gap-3">
+    <div class="p-4">
+      <div class="row">
+        <div class="col">
+          <!-- texto e video-->
+          <div class="clearfix">
+            <h1>História</h1>
+            <div class="embed-responsive embed-responsive-4by3">
+              <iframe
+                class="col-md-6 float-md-end mb-3 ms-md-3"
+                width="500"
+                height="280"
+                src="https://www.youtube.com/embed/8hNZ5y-VDnU?si=WZawVwOyfSjCKekO"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <p>
+              Fundada em 1994, a
+              <strong
+                >KRS ÁPICE Sistemas Elétricos e Instrumentação LTDA</strong
+              >
+              surgiu para atender uma demanda do mercado por uma empresa
+              especializada em oferecer soluções especializadas com foco em
+              projetos EIA (Elétrica, Instrumentação e Automação) no setor
+              industrial. Ao longo desses anos a
+              <strong>KRS ÁPICE</strong> foi construindo uma sólida experiencia
+              no atendimento das diversas necessidades de um projeto, e hoje
+              oferecemos serviços que atendem a todas as fases de um projeto,
+              desde a elaboração de propostas comerciais, para ajudar nossos
+              clientes em licitações e concorrências, até no comissionamento e
+              partida da planta, tomando todos os devidos cuidados para o
+              sucesso da operação.
+            </p>
+            <p>
+              Apesar de ser uma empresa considerada pequena, atualmente contando
+              com uma equipe com pouco menos de 20 pessoas, temos experiencia e
+              orgulho de ter participado de projetos de todos os tamanhos, desde
+              pequenos skids de Osmose, at[é enormes estações de tratamento,
+              como a ETE da mais nova planta da Suzano, que recebeu o titulo de
+              maior planta de celulose do mundo. Nossa história também é marcada
+              pela constante busca por acompanhar as tecnologias do mercado,
+              tanto tecnologias para melhorar a qualidade dos projetos, como por
+              exemplo novas ferramentas de calculo e simulação (como o Dialux,
+              para projetos de ilumina;cão), como também para sugerir
+              tecnologias mais atuais e eficientes para atender as demandas de
+              nossos clientes.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- download portifolio -->
+      <div class="row">
+        <a href="{% url 'portifolio_download' %}" download>
+          <button type="button" class="btn btn-primary">Portifolio</button>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
