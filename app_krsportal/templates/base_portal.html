@@ -1,0 +1,136 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <style>
+      body {
+        background-color: #2b52a0;
+      }
+
+      .shadow-simple {
+        box-shadow: 0 0.5rem 1rem rgba(4, 227, 243, 0.692) !important;
+      }
+      .shadow-double {
+        box-shadow: 0 4px 6px rgba(48, 75, 5, 0.788),
+          0 2px 4px rgba(226, 135, 17, 0.781) !important;
+      }
+      .shadow-glow {
+        box-shadow: 0 4px 6px rgba(0, 255, 234, 0.705),
+          /* sombra azul */ 0 2px 4px rgba(0, 47, 255, 0.541),
+          /* sombra leve */ 0 0 15px rgba(0, 255, 255, 0.658); /* glow (brilho difuso) */
+      }
+    </style>
+
+    <title>KRS APICE | LOGIN</title>
+  </head>
+  <body>
+    <header class="mb-auto" style="color: #bfd2ee; background-color: #2b52a0">
+      <div class="d-flex w-100 h-auto p-3 mx-auto flex-column">
+        <nav class="navbar" style="color: #bfd2ee">
+          <div class="container-fluid">
+            <a class="navbar-brand" href="{% url 'inicio' %}">
+              <img src="{% static 'site/imgs/logo.jpeg' %}" width="250" />
+            </a>
+            <div class="d-flex">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="{% url 'inicio' %}"
+                style="color: #bfd2ee"
+                ><strong>inicio</strong></a
+              >
+              <a
+                class="nav-link"
+                href="{% url 'sobre' %}"
+                style="color: #bfd2ee"
+                ><strong>Empresa</strong></a
+              >
+              <a
+                class="nav-link"
+                href="{% url 'servicos' %}"
+                style="color: #bfd2ee"
+                ><strong>Serviços</strong></a
+              >
+              <a
+                class="nav-link"
+                href="{% url 'contatos' %}"
+                style="color: #bfd2ee"
+                ><strong>Contatos</strong></a
+              >
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <!-- container menu lateral -->
+    <div class="container">
+      <table class="table">
+        <thead>
+          <tr></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="col">
+              <div
+                class="btn-group-vertical"
+                role="group"
+                aria-label="Button group with nested dropdown"
+              >
+                <button type="button" class="btn btn-primary">
+                  ADMINISTRATIVO
+                </button>
+                <button type="button" class="btn btn-primary">
+                  COORDENAÇÃO
+                </button>
+
+                <div class="btn-group" role="group">
+                  <button
+                    id="btnGroupDrop1"
+                    type="button"
+                    class="btn btn-primary dropdown-toggle"
+                    data-bs-toggle="dropdown"
+                    aria-expanded="false"
+                  >
+                    DOCUMENTAÇÃO
+                  </button>
+                  <ul class="dropdown-menu" aria-labelledby="btnGroupDrop1">
+                    <li>
+                      <a class="dropdown-item" href="#">CADASTRAR DOCUMENTO</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item" href="#">CONSULTAR DOCUMENTO</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </th>
+            <th scope="col-8">
+              <main>{% block app_interface %} {% endblock %}</main>
+            </th>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Optional JavaScript; choose one of the two! -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -14,6 +14,7 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
+from os import name
 from django.contrib import admin
 from django.urls import path, include
 from app_caddoc import views
@@ -27,5 +28,6 @@ urlpatterns = [
     path('servicos/', site_views.servicos, name='servicos'),
     path('contatos/', site_views.contatos, name='contatos'),
     path('portifolio_download/', site_views.portifolio_download, name='portifolio_download'),
-    path('login', portal_views.login, name='login')
+    path('login/', portal_views.login, name='login'),
+    path('portal/', portal_views.portal, name='portal')
 ]
